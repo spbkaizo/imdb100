@@ -75,7 +75,7 @@ go run . -r 1080p -s "bluray x265"
 
 ## 📜 LICENSE
 
-Do whatever you want. The compiler already has.
+MIT. Do whatever you want, within reason. The compiler already has, without.
 
 ---
 
