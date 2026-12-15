@@ -1,5 +1,16 @@
 # 🎬🧲🚀 imdb100 🚀🧲🎬
 
+[![CI](https://github.com/spbkaizo/imdb100/actions/workflows/ci.yml/badge.svg)](https://github.com/spbkaizo/imdb100/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/spbkaizo/imdb100?include_prereleases&sort=semver)](https://github.com/spbkaizo/imdb100/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go](https://img.shields.io/github/go-mod/go-version/spbkaizo/imdb100)](go.mod)
+[![Code size](https://img.shields.io/github/languages/code-size/spbkaizo/imdb100?label=code%20size&color=success)](main.go)
+![SLOC](https://img.shields.io/badge/SLOC-32-brightgreen)
+![Under 3KB](https://img.shields.io/badge/size-%3C3%20KB-brightgreen)
+![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![Readability](https://img.shields.io/badge/readability-0%25-red)
+![Emoji identifiers](https://img.shields.io/badge/emoji%20identifiers-illegal-orange)
+
 ```
 ╔══════════════════════════════════════════════╗
 ║   32 LINES   ·   2,954 BYTES   ·   0 DEPS    ║
@@ -20,6 +31,10 @@
 | 🔤 **Readable variable names** | **0** |
 
 Verify it yourself, we'll wait: `wc -lc main.go`
+
+🛡️ **CI enforces it.** A `size-gate` job fails the build if `main.go` reaches 3,000 bytes or 33 lines. Bloat does not pass.
+
+📦 **Releases:** tag `vX.Y.Z` and GitHub Actions + GoReleaser build binaries for darwin, linux, windows and freebsd (amd64, arm64), with checksums.
 
 > *"I have seen the future of movie acquisition, and it is 32 lines of Cyrillic."*
 > — nobody, ever

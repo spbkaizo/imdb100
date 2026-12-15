@@ -1,0 +1,51 @@
+# Release builds run in GitHub Actions on a version tag (see .github/workflows/release.yml).
+version: 2
+
+project_name: imdb100
+
+before:
+  hooks:
+    - go vet ./...
+
+builds:
+  - id: imdb100
+    main: .
+    binary: imdb100
+    env:
+      - CGO_ENABLED=0
+    goos: [darwin, linux, windows, freebsd]
+    goarch: [amd64, arm64]
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w -buildid=
+    mod_timestamp: "{{ .CommitTimestamp }}"
+
+archives:
+  - id: imdb100
+    formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    files:
+      - README.md
+      - LICENSE
+
+checksum:
+  name_template: checksums.txt
+  algorithm: sha256
+
+changelog:
+  use: git
+  sort: asc
+  filters:
+    exclude:
+      - "^test:"
+      - "^ci:"
+      - "^README"
+
+release:
+  github:
+    owner: spbkaizo
+    name: imdb100
