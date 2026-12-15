@@ -1,6 +1,6 @@
 # 🎬🧲🚀 imdb100 🚀🧲🎬
 
-> *"I have seen the future of movie acquisition, and it is 67 lines of Cyrillic."*
+> *"I have seen the future of movie acquisition, and it is 32 lines of Cyrillic."*
 > — nobody, ever
 
 ## 🤔 WHAT IS THIS
@@ -13,7 +13,7 @@ A Go program that:
 4. 🧲 selects the swarm with the most seeders, like a Darwinian sommelier
 5. 🚀 hands the magnet to Transmission, who has never once asked for any of this
 
-It does the work of a human with a browser and fifteen free minutes, but in **67 lines**, **zero dependencies**, and **names you cannot type**.
+It does the work of a human with a browser and fifteen free minutes, but in **32 lines**, **zero dependencies**, and **names you cannot type**.
 
 ## 🔤 THE IDENTIFIERS
 
@@ -21,13 +21,11 @@ Go identifiers may be any Unicode letter. Emoji are *not* letters. This was disc
 
 | Symbol | Means | Why |
 |---|---|---|
-| `Ж` | HTTP request | Looks like a bug on its back |
-| `𝓙` | JSON decoder | Fancy |
+| `𝓙` | HTTP GET + JSON decoder | Fancy |
 | `ν` | title normalizer | Greek, for the philosophical depth |
 | `ᛏ` | gzipped TSV streamer | Runic. Tyr, god of war and TSV files |
-| `ʂ` | magnet finder | A retroflex sibilant, as one does |
-| `ʐ` | Transmission poster | Its voiced cousin |
-| `ς` | the Transmission result | Final sigma. Final. Get it. |
+| `𝓜` | the magnet prefix | Because magnets |
+| `ς` | the verdict for each film | Final sigma. Final. Get it. |
 | `🧲 🚀 💀 🔥` | **string literals only** | Allowed to exist, not to be named |
 
 ## 🛠️ INSTALL
@@ -50,10 +48,7 @@ go run . -r 1080p -s "bluray x265"
 | `-s` | extra spec words, all must match | *(none)* |
 | `-n` | how many films | `100` |
 | `-d` | dry run: print magnets, touch nothing | off |
-| `-t` | Transmission RPC URL | `http://localhost:9091/transmission/rpc` |
-| `-u` | `user:pass` | *(none)* |
-
-Env vars `YTS` and `BAY` swap the mirrors, for when the internet has changed its mind again.
+| `-t` | Transmission RPC URL (`http://user:pass@host:9091/transmission/rpc` for auth) | `http://localhost:9091/transmission/rpc` |
 
 ## 📺 OUTPUT KEY
 
