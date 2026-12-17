@@ -32,7 +32,7 @@
 
 Verify it yourself, we'll wait: `wc -lc main.go`
 
-🛡️ **CI enforces it.** A `size-gate` job fails the build if `main.go` reaches 3,000 bytes or 33 lines. Bloat does not pass.
+🛡️ **CI enforces it.** A `size-gate` job fails the build if `main.go` reaches 3,000 bytes or 28 lines. Bloat does not pass.
 
 📦 **Releases:** tag `vX.Y.Z` and GitHub Actions + GoReleaser build binaries for darwin, linux, windows and freebsd (amd64, arm64), with checksums.
 
