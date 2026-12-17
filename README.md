@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/github/go-mod/go-version/spbkaizo/imdb100)](go.mod)
 [![Code size](https://img.shields.io/github/languages/code-size/spbkaizo/imdb100?label=code%20size&color=success)](main.go)
-![SLOC](https://img.shields.io/badge/SLOC-32-brightgreen)
+![SLOC](https://img.shields.io/badge/SLOC-27-brightgreen)
 ![Under 3KB](https://img.shields.io/badge/size-%3C3%20KB-brightgreen)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Readability](https://img.shields.io/badge/readability-0%25-red)
@@ -13,19 +13,19 @@
 
 ```
 ╔══════════════════════════════════════════════╗
-║   32 LINES   ·   2,954 BYTES   ·   0 DEPS    ║
+║   27 LINES   ·   2,853 BYTES   ·   0 DEPS    ║
 ║   LESS THAN 3 KILOBYTES. THE WHOLE THING.    ║
 ╚══════════════════════════════════════════════╝
 ```
 
-# 🚨 UNDER 3 KB. 🚨 32 SLOC. 🚨
+# 🚨 UNDER 3 KB. 🚨 27 SLOC. 🚨
 
 **That is not a typo.** The entire program, scraper, ranker, two torrent sites, and Transmission client, fits in **fewer bytes than this README's header**. It is smaller than a favicon. It is smaller than most `.gitignore` files. It is *much* smaller than the JPEG of a single film poster, which is the thing it downloads.
 
 | | |
 |---|---|
-| 📏 **Source lines** | **32** |
-| ⚖️ **Source size** | **2,954 bytes** (`wc -c main.go`) |
+| 📏 **Source lines** | **27** |
+| ⚖️ **Source size** | **2,853 bytes** (`wc -c main.go`) |
 | 📦 **Dependencies** | **0** (stdlib only) |
 | 🧑‍💻 **Files that matter** | **1** |
 | 🔤 **Readable variable names** | **0** |
@@ -36,7 +36,7 @@ Verify it yourself, we'll wait: `wc -lc main.go`
 
 📦 **Releases:** tag `vX.Y.Z` and GitHub Actions + GoReleaser build binaries for darwin, linux, windows and freebsd (amd64, arm64), with checksums.
 
-> *"I have seen the future of movie acquisition, and it is 32 lines of Cyrillic."*
+> *"I have seen the future of movie acquisition, and it is 27 lines of Cyrillic."*
 > — nobody, ever
 
 ## 🤔 WHAT IS THIS
@@ -49,7 +49,7 @@ A Go program that:
 4. 🧲 selects the swarm with the most seeders, like a Darwinian sommelier
 5. 🚀 hands the magnet to Transmission, who has never once asked for any of this
 
-It does the work of a human with a browser and fifteen free minutes, but in **32 lines**, **under 3 KB**, **zero dependencies**, and **names you cannot type**.
+It does the work of a human with a browser and fifteen free minutes, but in **27 lines**, **under 3 KB**, **zero dependencies**, and **names you cannot type**.
 
 ## 🔤 THE IDENTIFIERS
 
